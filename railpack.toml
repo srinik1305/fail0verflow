@@ -1,0 +1,5 @@
+[providers.node]
+enabled = true
+
+[deploy]
+startCommand = "node server.js"
