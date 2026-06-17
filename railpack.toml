@@ -1,0 +1,12 @@
+[providers]
+# Explicitly use only the Node.js provider.
+# This prevents Railpack from auto-detecting vite.config.js and switching
+# to static-site (Caddy) mode, which does not bind to $PORT correctly.
+node = true
+staticSite = false
+
+[build]
+cmd = "npm run build"
+
+[deploy]
+startCmd = "node server.js"
